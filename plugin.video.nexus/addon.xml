@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<addon id="plugin.video.nexus" name="NEXUS" version="0.5.1" provider-name="NEXUS">
+<addon id="plugin.video.nexus" name="NEXUS" version="0.5.2" provider-name="NEXUS">
   <requires>
     <import addon="xbmc.python" version="3.0.1"/>
     <import addon="script.module.requests" version="2.31.0"/>
@@ -18,7 +18,7 @@
     <disclaimer lang="en_GB">This product uses the TMDB API but is not endorsed or certified by TMDB.</disclaimer>
     <platform>all</platform>
     <license>GPL-2.0-or-later</license>
-    <news>0.5.1: iconos y fondo propios de NEXUS. 0.5.0: Trakt opcional con tu propia app (vistos en ambos sentidos), diagnóstico ampliado con comprobación de conexiones e informe, licencia GPL-2.0, repositorio de instalación. 0.4.0: reproducción desde fuentes autorizadas (biblioteca de Kodi y servidor Jellyfin propio), elección de fuente, reanudar, Mis servidores, registro automático del progreso. 0.3.0: favoritos, marcar visto/no visto (película, episodio, temporada), continuar viendo, siguiente episodio, historial, menús contextuales. 0.2.0: catálogo TMDB (listas, géneros, fichas, temporadas, episodios, reparto, colecciones, similares, personas, búsqueda con historial). 0.1.0: esqueleto inicial.</news>
+    <news>0.5.2: inicio con Continuar viendo y Siguiente episodio, vistas de pósteres en Estuary, puntuación y año en los listados, iconos propios para géneros, reparto, colecciones, similares, tráiler y página siguiente. 0.5.1: iconos y fondo propios de NEXUS. 0.5.0: Trakt opcional con tu propia app (vistos en ambos sentidos), diagnóstico ampliado con comprobación de conexiones e informe, licencia GPL-2.0, repositorio de instalación. 0.4.0: reproducción desde fuentes autorizadas (biblioteca de Kodi y servidor Jellyfin propio), elección de fuente, reanudar, Mis servidores, registro automático del progreso. 0.3.0: favoritos, marcar visto/no visto (película, episodio, temporada), continuar viendo, siguiente episodio, historial, menús contextuales. 0.2.0: catálogo TMDB (listas, géneros, fichas, temporadas, episodios, reparto, colecciones, similares, personas, búsqueda con historial). 0.1.0: esqueleto inicial.</news>
     <assets>
       <icon>resources/media/icon.png</icon>
       <fanart>resources/media/fanart.png</fanart>
