@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<addon id="skin.nexus" version="1.0.0" name="NEXUS Skin" provider-name="NEXUS (basada en Estuary de phil65 e Ichabod Fletchman)">
+	<requires>
+		<import addon="xbmc.gui" version="5.17.0"/>
+	</requires>
+	<extension point="xbmc.gui.skin" debugging="false">
+		<res width="1920" height="1440" aspect="4:3" default="false" folder="xml" />
+		<res width="1920" height="1280" aspect="3:2" default="false" folder="xml" />
+		<res width="1920" height="1200" aspect="16:10" default="false" folder="xml" />
+		<res width="2040" height="1080" aspect="17:9" default="false" folder="xml" />
+		<res width="1920" height="1080" aspect="16:9" default="true" folder="xml" />
+		<res width="2560" height="1080" aspect="21:9" default="false" folder="xml" />
+		<res width="2338" height="1080" aspect="19.5:9" default="false" folder="xml" />
+		<res width="2160" height="1080" aspect="18:9" default="false" folder="xml" />
+	</extension>
+	<extension point="xbmc.addon.metadata">
+		<platform>all</platform>
+		<license>CC BY-SA 4.0, GNU GENERAL PUBLIC LICENSE Version 2.0</license>
+		<source>https://github.com/KbzaBombilla/nexus-repo</source>
+		<summary lang="es_ES">Skin NEXUS: Estuary con la estética y el inicio de NEXUS</summary>
+		<summary lang="en_GB">NEXUS skin: Estuary with NEXUS look and home screen</summary>
+		<description lang="es_ES">Bifurcación de Estuary (la skin oficial de Kodi, de phil65 e Ichabod Fletchman) con colores, fondo e inicio de NEXUS: filas de películas y series, continuar viendo y favoritos de NEXUS en la pantalla principal. Licencias CC BY-SA 4.0 y GPL-2.0; cambios detallados en NOTICE.txt.</description>
+		<description lang="en_GB">Fork of Estuary (Kodi's official skin by phil65 and Ichabod Fletchman) with NEXUS colours, background and home screen: NEXUS movie and TV rows, continue watching and favourites on the main screen. Licensed CC BY-SA 4.0 and GPL-2.0; changes listed in NOTICE.txt.</description>
+		<assets>
+			<icon>resources/icon.png</icon>
+			<fanart>resources/fanart.png</fanart>
+		</assets>
+	</extension>
+</addon>
